@@ -38,6 +38,7 @@
 ### TanStack Start (Alpha)
 - [Clerk Authentication with Clerk](https://clerk.com/docs/quickstarts/tanstack-start) - Clerk's TanStack Start SDK gives you access to prebuilt components, React hooks, and helpers to make user authentication easier.
 - [Convex](https://docs.convex.dev/quickstart/tanstack-start) - Query data from Convex (Backend as a Service) in a TanStack Start site.
+- [Eden Stack](https://eden-stack.com) - Production-ready AI-native SaaS starter kit built on TanStack Start with an embedded Elysia API, end-to-end type safety via Eden Treaty, TanStack Router, and TanStack Query. Includes auth, payments, AI features (agentic chat, web search, RAG), background jobs, and Expo React Native for mobile.
 
 ### TanStack Form
 
