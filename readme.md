@@ -24,6 +24,8 @@
 
 - [React Query Hooks for Firebase](https://github.com/invertase/tanstack-query-firebase)- React Query hooks for managing asynchronous operations with Firebase. Supports Authentication, Analytics, Firestore, and Realtime Database.
 
+- [CiteMe](https://github.com/danielnichiata96/citeme) - An AI-powered academic citation generator built with Next.js that uses TanStack Query extensively for data fetching, caching, and state management across its citation search and library features.
+
 
 ### TansStack Table
 
