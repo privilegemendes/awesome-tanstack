@@ -42,7 +42,7 @@
 ### TanStack Form
 
 ### TanStack Router
-
+- [speedy-router](https://github.com/anonrig/router) - The TanStack Router API rebuilt for the hot path.
 
 ## Tutorials & Articles
 
