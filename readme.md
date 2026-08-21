@@ -31,6 +31,8 @@
 
 - [Data Table Filters](https://github.com/openstatusHQ/data-table-filters) - A playground for exploring TanStack Table with various filter options and customizations.
 
+- [snowtable](https://github.com/snowpact/snowtable) - Ultra-light, registry-based table wrapper pairing TanStack Table with TanStack Query (client & server) behind one uniform API.
+
 
 ### Tanstack Virtual
 - [Virtual Grid](https://github.com/niikeec/virtual-grid) - A library for implementing virtualized grids, ideal for efficiently rendering large data sets with minimal performance overhead.
