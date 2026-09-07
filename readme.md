@@ -42,7 +42,7 @@
 ### TanStack Form
 
 ### TanStack Router
-
+- [Hype Stack](https://github.com/BetterTyped/hype-stack) - Fullstack SaaS monorepo template using TanStack Router, React, Hono, Vite, and shadcn/ui.
 
 ## Tutorials & Articles
 
