@@ -50,6 +50,8 @@
 
 ## TanStack Router
 
+- [speedy-router](https://github.com/anonrig/router) - Reimplementation of the TanStack Router API for React 19.2, focused on faster navigation and SSR.
+
 ## Videos
 
 - [Tanner Linsley](https://www.youtube.com/user/tannerlinsley) - YouTube channel of the creator of TanStack.
