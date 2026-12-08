@@ -51,6 +51,7 @@
 ## TanStack Router
 
 - [speedy-router](https://github.com/anonrig/router) - Reimplementation of the TanStack Router API for React 19.2, focused on faster navigation and SSR.
+- [Hype Stack](https://github.com/BetterTyped/hype-stack) - Full-stack app template using TanStack Router with React, Hono, Vite and shadcn/ui.
 
 ## Videos
 
