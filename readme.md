@@ -36,6 +36,7 @@
 - [Virtual Grid](https://github.com/niikeec/virtual-grid) - A library for implementing virtualized grids, ideal for efficiently rendering large data sets with minimal performance overhead.
 
 ### TanStack Start (Alpha)
+- [Mockatoo](https://mockatoo.globalunderdog.com) - Free mock OAuth provider for testing sign-in in development, E2E tests and CI, with TanStack Start examples for [Better Auth](https://github.com/mockatoo/examples/tree/main/better-auth-tanstack-start) and [Auth.js](https://github.com/mockatoo/examples/tree/main/authjs-tanstack-start).
 - [Clerk Authentication with Clerk](https://clerk.com/docs/quickstarts/tanstack-start) - Clerk's TanStack Start SDK gives you access to prebuilt components, React hooks, and helpers to make user authentication easier.
 - [Convex](https://docs.convex.dev/quickstart/tanstack-start) - Query data from Convex (Backend as a Service) in a TanStack Start site.
 
