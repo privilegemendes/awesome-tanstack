@@ -29,12 +29,15 @@
 - [Query Key Factory](https://github.com/lukemorales/query-key-factory) - Type-safe, standardized query keys for cache management.
 - [OpenAPI React Query Codegen](https://github.com/7nohe/openapi-react-query-codegen) - Generates TanStack Query hooks from OpenAPI schemas.
 - [TanStack Query Firebase](https://github.com/invertase/tanstack-query-firebase) - Hooks for Firebase Authentication, Analytics, Firestore and Realtime Database.
+- [Connect Query](https://github.com/connectrpc/connect-query-es) - Use TanStack Query with Connect and gRPC APIs, with the types generated for you.
+- [Jotai TanStack Query](https://github.com/jotai-labs/jotai-tanstack-query) - Turns your queries and mutations into Jotai atoms, so server data sits next to the rest of your state.
 
 ## TanStack Table
 
 - [Material React Table](https://github.com/KevinVandy/material-react-table) - Fully featured Material UI implementation of TanStack Table, written in TypeScript.
 - [Data Table Filters](https://github.com/openstatusHQ/data-table-filters) - Playground for TanStack Table filtering, sorting and customization.
 - [snowtable](https://github.com/snowpact/snowtable) - React data table that combines TanStack Table and TanStack Query, with client-side and server-side modes.
+- [Niko Table](https://github.com/Semkoo/niko-table-registry) - Data tables for shadcn/ui that you copy into your project and own, with filters, pinning and an editable grid.
 
 ## TanStack Virtual
 
@@ -45,15 +48,21 @@
 - [Clerk](https://clerk.com/docs/quickstarts/tanstack-start) - Authentication SDK with prebuilt components, hooks and helpers for TanStack Start.
 - [Convex](https://docs.convex.dev/quickstart/tanstack-start) - Query data from the Convex backend in a TanStack Start app.
 - [Mockatoo](https://mockatoo.globalunderdog.com) - Mock OAuth provider for testing sign-in in development, E2E tests and CI.
+- [Start UI Web](https://github.com/BearStudio/start-ui-web) - The starter BearStudio uses for client work, with auth, a database and tests already set up.
+- [TanStack Start Dashboard](https://github.com/Kiranism/tanstack-start-dashboard) - Admin dashboard starter with shadcn/ui, so you don't build another sidebar from scratch.
+- [Cove](https://github.com/mugnavo/cove) - Small TanStack Start template with Better Auth, Drizzle and shadcn/ui.
 
 ## TanStack Form
 
 - [TanStack Form Docs](https://tanstack.com/form) - Guides and API reference for TanStack Form.
+- [tancn](https://github.com/Vijayabaskar56/tancn) - Drag-and-drop builder that writes the TanStack Form and Table code for you.
+- [shadcn TanStack Form](https://github.com/FatahChan/shadcn-tanstack-form) - Form components from shadcn/ui, already wired up to TanStack Form.
 
 ## TanStack Router
 
 - [speedy-router](https://github.com/anonrig/router) - Reimplementation of the TanStack Router API for React 19.2, focused on faster navigation and SSR.
 - [Hype Stack](https://github.com/BetterTyped/hype-stack) - Full-stack app template using TanStack Router with React, Hono, Vite and shadcn/ui.
+- [TanStack Hono](https://github.com/bskimball/tanstack-hono) - Example of rendering TanStack Router pages on the server with Hono, all in one app.
 
 ## Videos
 
