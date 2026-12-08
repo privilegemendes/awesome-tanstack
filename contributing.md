@@ -1,25 +1,24 @@
 # Contribution Guidelines
 
-Please note that this project is released with a
-[Contributor Code of Conduct](code-of-conduct.md). By participating in this
-project you agree to abide by its terms.
+Please note that this project is released with a [Contributor Code of Conduct](code-of-conduct.md). By participating in this project you agree to abide by its terms.
 
----
+## Adding an entry
 
-Ensure your pull request adheres to the following guidelines:
+This list is a curation of the best TanStack resources, not a directory of everything. Before you open a pull request, check that your entry:
 
-- Make sure you take care of this
-- And this as well
-- And don't forget to check this
+- Is directly about a TanStack library, or built on one.
+- Is actively maintained, documented and not archived or deprecated.
+- Is not already on the list.
+- Has been public for at least 30 days.
 
-Thank you for your suggestions!
+Then make sure the pull request:
 
+- Adds one entry per pull request, with a title like `Add Name of Project`.
+- Puts the entry at the bottom of the matching section.
+- Uses the format `- [Name](link) - Description.`
+- Has a short, neutral description that starts with an uppercase letter and ends with a period. No taglines, marketing words or links inside the description.
+- Says so in the pull request if you build or maintain the project.
 
-## Updating your PR
+## Updating your pull request
 
-A lot of times, making a PR adhere to the standards above can be difficult.
-If the maintainers notice anything that we'd like changed, we'll ask you to
-edit your PR before we merge it. There's no need to open a new PR, just edit
-the existing one. If you're not sure how to do that,
-[here is a guide](https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md)
-on the different ways you can update your PR so that we can merge it.
+If something needs changing, we'll ask you to edit your pull request before we merge it. There's no need to open a new one: push to the same branch. If you're not sure how, [here is a guide](https://github.com/RichardLitt/knowledge/blob/master/github/amending-a-commit-guide.md) on the different ways to update a pull request.
