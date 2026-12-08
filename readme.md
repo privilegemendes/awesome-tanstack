@@ -44,6 +44,7 @@
 
 - [Clerk](https://clerk.com/docs/quickstarts/tanstack-start) - Authentication SDK with prebuilt components, hooks and helpers for TanStack Start.
 - [Convex](https://docs.convex.dev/quickstart/tanstack-start) - Query data from the Convex backend in a TanStack Start app.
+- [Mockatoo](https://mockatoo.globalunderdog.com) - Mock OAuth provider for testing sign-in in development, E2E tests and CI.
 
 ## TanStack Form
 
