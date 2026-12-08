@@ -34,6 +34,7 @@
 
 - [Material React Table](https://github.com/KevinVandy/material-react-table) - Fully featured Material UI implementation of TanStack Table, written in TypeScript.
 - [Data Table Filters](https://github.com/openstatusHQ/data-table-filters) - Playground for TanStack Table filtering, sorting and customization.
+- [snowtable](https://github.com/snowpact/snowtable) - React data table that combines TanStack Table and TanStack Query, with client-side and server-side modes.
 
 ## TanStack Virtual
 
