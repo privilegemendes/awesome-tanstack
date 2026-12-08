@@ -1,60 +1,68 @@
-# Awesome Tanstack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome TanStack [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> a curated list of examples using Tanstack Headless, type-safe, &amp; powerful utilities
+> Headless, type-safe libraries for data fetching, tables, virtualization, forms and routing in TypeScript and JavaScript.
 
+[TanStack](https://tanstack.com) is a family of open-source libraries created by Tanner Linsley. They work with React, Vue, Solid, Svelte, Angular and plain JavaScript.
 
 ## Contents
 
-- [TanStack Libraries](#tanstack-libraries)
-  - [TanStack Query](#tanstack-query)
-  - [TanStack Table](#tanstack-table)
-  - [TanStack Virtual](#tanstack-virtual)
-  - [TanStack Start](#tanstack-start)
-  - [TanStack Form](#tanstack-form)
-  - [TanStack Router](#tanstack-router)
-- [Contribute](#contribute)
+- [Official Libraries](#official-libraries)
+- [TanStack Query](#tanstack-query)
+- [TanStack Table](#tanstack-table)
+- [TanStack Virtual](#tanstack-virtual)
+- [TanStack Start](#tanstack-start)
+- [TanStack Form](#tanstack-form)
+- [TanStack Router](#tanstack-router)
+- [Videos](#videos)
 
+## Official Libraries
 
-## TanStack Libraries
+- [TanStack Query](https://github.com/TanStack/query) - Asynchronous state management, server-state utilities and data fetching.
+- [TanStack Table](https://github.com/TanStack/table) - Headless UI for building tables and data grids.
+- [TanStack Virtual](https://github.com/TanStack/virtual) - Headless UI for virtualizing long lists and grids.
+- [TanStack Form](https://github.com/TanStack/form) - Headless, type-safe form state management.
+- [TanStack Router](https://github.com/TanStack/router) - Fully type-safe router with built-in data loading and caching.
+- [TanStack Start](https://tanstack.com/start) - Full-stack React framework built on TanStack Router.
 
-### TanStack Query
-- [Query Key Factory](https://github.com/lukemorales/query-key-factory)- A library for creating typesafe, standardized query keys, which is particularly useful for cache management in TanStack Query.
+## TanStack Query
 
-- [OpenAPI React Query Codegen](https://github.com/7nohe/openapi-react-query-codegen) - A code generator for creating React Query (TanStack Query) hooks based on OpenAPI schemas.
+- [Query Key Factory](https://github.com/lukemorales/query-key-factory) - Type-safe, standardized query keys for cache management.
+- [OpenAPI React Query Codegen](https://github.com/7nohe/openapi-react-query-codegen) - Generates TanStack Query hooks from OpenAPI schemas.
+- [TanStack Query Firebase](https://github.com/invertase/tanstack-query-firebase) - Hooks for Firebase Authentication, Analytics, Firestore and Realtime Database.
 
-- [React Query Hooks for Firebase](https://github.com/invertase/tanstack-query-firebase)- React Query hooks for managing asynchronous operations with Firebase. Supports Authentication, Analytics, Firestore, and Realtime Database.
+## TanStack Table
 
+- [Material React Table](https://github.com/KevinVandy/material-react-table) - Fully featured Material UI implementation of TanStack Table, written in TypeScript.
+- [Data Table Filters](https://github.com/openstatusHQ/data-table-filters) - Playground for TanStack Table filtering, sorting and customization.
 
-### TansStack Table
+## TanStack Virtual
 
-- [Material React Table](https://github.com/KevinVandy/material-react-table) - A fully featured Material UI V5 implementation of TanStack React Table V8, written from the ground up in TypeScript.
+- [Virtual Grid](https://github.com/niikeec/virtual-grid) - Virtualized grids for rendering large data sets with little performance overhead.
 
-- [Data Table Filters](https://github.com/openstatusHQ/data-table-filters) - A playground for exploring TanStack Table with various filter options and customizations.
+## TanStack Start
 
+- [Clerk](https://clerk.com/docs/quickstarts/tanstack-start) - Authentication SDK with prebuilt components, hooks and helpers for TanStack Start.
+- [Convex](https://docs.convex.dev/quickstart/tanstack-start) - Query data from the Convex backend in a TanStack Start app.
 
-### Tanstack Virtual
-- [Virtual Grid](https://github.com/niikeec/virtual-grid) - A library for implementing virtualized grids, ideal for efficiently rendering large data sets with minimal performance overhead.
+## TanStack Form
 
-### TanStack Start (Alpha)
-- [Clerk Authentication with Clerk](https://clerk.com/docs/quickstarts/tanstack-start) - Clerk's TanStack Start SDK gives you access to prebuilt components, React hooks, and helpers to make user authentication easier.
-- [Convex](https://docs.convex.dev/quickstart/tanstack-start) - Query data from Convex (Backend as a Service) in a TanStack Start site.
+- [TanStack Form Docs](https://tanstack.com/form) - Guides and API reference for TanStack Form.
 
-### TanStack Form
+## TanStack Router
 
-### TanStack Router
-- [Hype Stack](https://github.com/BetterTyped/hype-stack) - Fullstack SaaS monorepo template using TanStack Router, React, Hono, Vite, and shadcn/ui.
+- [speedy-router](https://github.com/anonrig/router) - Reimplementation of the TanStack Router API for React 19.2, focused on faster navigation and SSR.
+- [Hype Stack](https://github.com/BetterTyped/hype-stack) - Full-stack app template using TanStack Router with React, Hono, Vite and shadcn/ui.
 
-## Tutorials & Articles
+## Videos
 
-### YouTube
-- [Tanner Linsley Channel](https://www.youtube.com/user/tannerlinsley) - Tanner Linsley, creator of TanStack, shares tutorials and insights on building full-stack React applications.
-- [The Journey To Making A New Framework: TanStack Start with Tanner Linsley](https://www.youtube.com/watch?v=qVnzbeo6rH0) - Tanner Linsley, creator of TanStack, talks about the journey of creating TanStack Start, a new full-stack React framework.
-- [An Early Glimpse of TanStack Start](https://www.youtube.com/watch?v=AuHqwQsf64o) - TanStack Start is a fresh take on full-stack React development by the same creators of TanStack Query and TanStack Router.
-- [TanStack Table Tutorial](https://www.youtube.com/watch?v=CjqG277Hmgg) - In this video you'll learn how to create a complex, customizable table using the TanStack table library using Chakra UI.
-- [TanStack Form Podcast](https://www.youtube.com/shorts/JpUDJO6yZIw) -Podcast @devtoolsfm talks about their chat with creator Taylor Lindsey about introducing TanStack Form.
-- [Is TanStack Router Better than React-Router?](https://www.youtube.com/watch?v=qOwnQJOClrw) - An example using TanStack Router for streaming movies.
-- [Next Gen Fullstack React with TanStack Start](https://www.youtube.com/watch?v=4PymccvinIo) - Scott and Wes from Syntax talk with Tanner Linsley, creator of TanStack, about the React ecosystem, and the evolution and futue of TanStack's suite of tools, including TanStack Router and TanStack Start.
+- [Tanner Linsley](https://www.youtube.com/user/tannerlinsley) - YouTube channel of the creator of TanStack.
+- [The Journey to Making a New Framework](https://www.youtube.com/watch?v=qVnzbeo6rH0) - Tanner Linsley on how TanStack Start came to be.
+- [An Early Glimpse of TanStack Start](https://www.youtube.com/watch?v=AuHqwQsf64o) - First look at the full-stack framework from the creators of TanStack Query and Router.
+- [React Table Tutorial](https://www.youtube.com/watch?v=CjqG277Hmgg) - Building a complex, customizable table with TanStack Table and Chakra UI.
+- [TanStack Forms on devtools.fm](https://www.youtube.com/shorts/JpUDJO6yZIw) - Short clip from the devtools.fm podcast introducing TanStack Form.
+- [Is TanStack Router Better Than React Router?](https://www.youtube.com/watch?v=qOwnQJOClrw) - Jack Herrington compares the two routers with a movie-streaming example.
+- [Next Gen Fullstack React with TanStack](https://www.youtube.com/watch?v=4PymccvinIo) - Syntax podcast with Tanner Linsley on TanStack Router, Start and the React ecosystem.
 
-## Contribute
+## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
