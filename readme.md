@@ -51,6 +51,9 @@
 - [Start UI Web](https://github.com/BearStudio/start-ui-web) - The starter BearStudio uses for client work, with auth, a database and tests already set up.
 - [TanStack Start Dashboard](https://github.com/Kiranism/tanstack-start-dashboard) - Admin dashboard starter with shadcn/ui, so you don't build another sidebar from scratch.
 - [Cove](https://github.com/mugnavo/cove) - Small TanStack Start template with Better Auth, Drizzle and shadcn/ui.
+- [BurnerMail](https://github.com/anxkhn/burnermail) - Disposable email addresses for your Cloudflare domains with live OTP capture, R2 attachments, and optional Gmail forwarding, built with TanStack Start and Cloudflare Workers.
+- [Polity](https://github.com/anxkhn/polity) - Interactive world atlas of two-way diplomatic state recognition across 205 polities and 15 disputed border zones, built with TanStack Start and D3-Geo.
+
 
 ## TanStack Form
 
